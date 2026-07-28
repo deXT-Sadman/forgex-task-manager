@@ -1,0 +1,7 @@
+[submodule "forgex-backend"]
+    path = forgex-backend
+    url = https://github.com/deXT-Sadman/forgex-backend.git
+
+[submodule "forgex-flutter"]
+    path = forgex-flutter
+    url = https://github.com/deXT-Sadman/forgex-flutter.git
