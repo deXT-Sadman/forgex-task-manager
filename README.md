@@ -9,7 +9,7 @@ A full-stack, offline-first task management app: a Flutter mobile client paired 
 
 ## 📱 Preview
 
-Full screenshot gallery is in [`forgex-flutter/README.md`](./forgex-flutter/README.md#-screenshots).
+Full screenshot gallery is in [`forgex-flutter/README.md`]([./forgex-flutter/README.md#-screenshots](https://github.com/deXT-Sadman/forgex-flutter)).
 
 ## 🏗️ How the two halves fit together
 
