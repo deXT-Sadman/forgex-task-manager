@@ -9,10 +9,6 @@ A full-stack, offline-first task management app: a Flutter mobile client paired 
 
 ## 📱 Preview
 
-| Splash | Login | Home | Add Task |
-|---|---|---|---|
-| ![](forgex-flutter/screenshots/splash.png) | ![](forgex-flutter/screenshots/login.png) | ![](forgex-flutter/screenshots/home.png) | ![](forgex-flutter/screenshots/addTask.png) |
-
 Full screenshot gallery is in [`forgex-flutter/README.md`](./forgex-flutter/README.md#-screenshots).
 
 ## 🏗️ How the two halves fit together
